@@ -8,6 +8,7 @@ MiParqueo es una aplicación web que no requiere hardware especializado.
 Todos los usuarios interactúan con el sistema mediante computadores, tabletas o dispositivos móviles con navegador web moderno, acceso a internet y lector de correo institucional para validación de notificaciones.
 
 # 3.3 Interfaces de software
+A continuación se relacionan los productos de software externos con los que MiParqueo se conecta.
 Sistema / Software | Función
 -- | --
 Servicio de correo institucional | Enviar recordatorios y alertas de reserva.
