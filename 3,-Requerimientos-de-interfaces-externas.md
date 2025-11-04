@@ -17,3 +17,12 @@ Servidor web | Hospedaje del sistema.
 Sistema de autenticación interno | Gestión de acceso y cifrado de contraseñas (bcrypt).
 Navegadores compatibles | Chrome, Firefox, Edge, Safari.
 
+# 3.4 Interfaces de comunicacion
+MiParqueo se conecta con servicios externos utilizando los siguientes protocolos y canales:
+
+Sistema Externo | Canal | Descripción de la Conexión | Puerto/Configuración | Seguridad/Restricciones
+-- | -- | -- | -- | --
+Servicio de Correo Institucional | SMTP | Envío de correos para notificaciones de reserva, recordatorios 30 minutos antes e indicación de expiración | Puerto 587 (STARTTLS) / 465 (SSL) | Autenticación institucional, cifrado TLS, reintentos automáticos
+Base de Datos | Conexión SQL | El sistema se conecta para operaciones CRUD de usuarios, reservas y espacios | Puerto 3306 (MySQL) / 5432 (PostgreSQL) | Credenciales en servidor seguro, cifrado, integridad referencial, backups periódicos
+Navegadores Web (Clientes) | HTTPS | Los usuarios acceden al sistema a través de navegador web seguro | Puerto 443 con certificado SSL/TLS | Autenticación por sesión, cierre automático por inactividad (10 minutos), validación de rol
+Servidor Web | HTTP/HTTPS interno | Comunicación entre componentes del sistema (backend, tareas programadas) | Puertos internos según servidor | Acceso restringido, tokens internos, firewall institucional
