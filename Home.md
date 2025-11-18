@@ -1,6 +1,6 @@
 # Bienvenido al Proyecto MiParqueo: Sistema de Gestión de Reservas de Parqueaderos Universitarios
 
-Bienvenido a la documentación oficial de MiParqueo, un sistema web diseñado para gestionar la reserva de parqueaderos universitarios de manera organizada, segura y eficiente. Este repositorio reúne el trabajo técnico, conceptual y visual desarrollado como parte del proyecto final del semestre en Ingeniería de Software.
+¡Hola! mi nombre es Juan Jose Rueda Viveros Bienvenido a la documentación oficial de MiParqueo, un sistema web diseñado para gestionar la reserva de parqueaderos universitarios de manera organizada, segura y eficiente. Este repositorio reúne el trabajo técnico, conceptual y visual desarrollado como parte del proyecto final del semestre en Ingeniería de Software.
 
 ---
 
