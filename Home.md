@@ -79,6 +79,6 @@ Puedes revisar, estudiar o adaptar este proyecto como referencia para tus propio
 Te invito a explorar todas las secciones de esta wiki, revisar los diagramas, leer las historias de usuario y conocer cada parte del sistema.  
 Si deseas compartir comentarios o sugerencias, puedes contactarme al siguiente correo:
 
-**tunombre@correo.com**
+**juan.ruedav@campusucc.edu.co**
 
 Tu retroalimentación será bienvenida y valorada.
