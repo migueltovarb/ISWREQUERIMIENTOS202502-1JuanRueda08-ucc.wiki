@@ -1,86 +1,84 @@
-# Bienvenido al Proyecto **MiParqueo: Sistema de Gestión de Reservas de Parqueaderos Universitarios**
+# Bienvenido al Proyecto MiParqueo: Sistema de Gestión de Reservas de Parqueaderos Universitarios
 
-¡Hola! mi nombre es Juan Jose Rueda Viveros. Bienvenido a la documentación oficial de **MiParqueo**, un sistema web diseñado para gestionar la reserva de parqueaderos universitarios de manera organizada, segura y eficiente. Este repositorio reúne todo el trabajo técnico, conceptual y visual desarrollado como parte del proyecto final del semestre en Ingeniería de Software.
+Bienvenido a la documentación oficial de MiParqueo, un sistema web diseñado para gestionar la reserva de parqueaderos universitarios de manera organizada, segura y eficiente. Este repositorio reúne el trabajo técnico, conceptual y visual desarrollado como parte del proyecto final del semestre en Ingeniería de Software.
 
 ---
 
-## 🚗 ¿Qué es MiParqueo?
+## ¿Qué es MiParqueo?
 
-El problema es claro: la falta de control y organización en los parqueaderos de las instituciones educativas genera demoras, confusiones, ocupaciones indebidas y pérdida de tiempo para estudiantes, docentes y personal administrativo.
+Los parqueaderos universitarios suelen presentar problemas comunes: falta de control sobre los espacios, ocupaciones indebidas, congestión y ausencia de trazabilidad sobre el uso. Esto afecta tanto a estudiantes como a docentes y personal administrativo.
 
-**MiParqueo** surge para resolverlo con una plataforma centralizada que permite:
+MiParqueo surge como solución a estos inconvenientes mediante una plataforma centralizada que permite:
 
 - Reservar espacios de parqueadero por horas.
 - Consultar disponibilidad en tiempo real.
-- Validar reservas y registrar entradas/salidas desde vigilancia.
+- Validar reservas y registrar entradas y salidas desde vigilancia.
 - Gestionar espacios y generar reportes desde un panel administrativo.
 - Enviar notificaciones automáticas, recordatorios y avisos de expiración.
 
-Todo en un sistema accesible y fácil de usar.
+Todo esto en una aplicación accesible, clara y fácil de usar.
 
 ---
 
-## 🌟 ¿Por qué este sistema es diferente?
+## ¿Por qué este sistema es diferente?
 
-### ✔ Usabilidad
-Una interfaz simple y clara: formularios intuitivos, colores de estados, mensajes descriptivos y navegación directa para cualquier usuario universitario.
+### Usabilidad
+La interfaz fue diseñada pensando en la simplicidad: formularios claros, navegación intuitiva y mensajes directos para que cualquier usuario pueda realizar una reserva sin complicaciones.
 
-### ✔ Organización
-Control del flujo de vehículos mediante reservas por hora, modificación limitada y trazabilidad completa.
+### Organización
+El flujo de uso del parqueadero se optimiza mediante reservas por hora, reglas de modificación y cancelación, y control total de ocupación.
 
-### ✔ Seguridad
-Acceso mediante correo institucional, contraseñas cifradas, sesiones con cierre automático y control de roles (Administrador, Vigilante, Usuario).
+### Seguridad
+Acceso mediante correo institucional, contraseñas cifradas, control de roles (Administrador, Vigilante y Usuario) y cierre automático por inactividad.
 
-### ✔ Trazabilidad total
-Historial de reservas, registros de acceso, información de ocupación por espacio y reportes descargables.
+### Trazabilidad
+Historial completo de reservas, registro de accesos y reportes descargables en formatos PDF y Excel.
 
-### ✔ Notificaciones inteligentes
-Recordatorios 30 minutos antes, avisos al expirar una reserva, y confirmaciones visuales para cada acción importante.
+### Notificaciones
+Recordatorios previos al inicio de la reserva, avisos de expiración y mensajes de confirmación para cada acción importante.
 
 ---
 
-## 📚 ¿Qué encontrarás en esta wiki?
+## ¿Qué encontrarás en esta wiki?
 
-Aquí tienes toda la documentación del desarrollo de **MiParqueo**, incluyendo:
+Este espacio reúne toda la documentación necesaria para comprender y evaluar el desarrollo del sistema MiParqueo. Incluye:
 
 - Justificación del problema y análisis del entorno.
-- Objetivos generales y específicos del sistema.
-- Requerimientos funcionales y no funcionales detallados.
+- Objetivos generales y específicos.
+- Requerimientos funcionales y no funcionales.
 - Historias de usuario, casos de uso y diagramas UML (contexto, clases, secuencia).
-- Prototipos, wireframes y pantallazos del sistema.
+- Prototipos, wireframes y capturas de pantalla.
 - Manuales de usuario, vigilante y administrador.
-- Diseño técnico, decisiones de arquitectura y modelo de datos.
-- Resultados, aprendizajes, conclusiones y futuras mejoras.
+- Diseño técnico, arquitectura y modelo de datos.
+- Conclusiones, resultados del desarrollo y posibles mejoras futuras.
 - Preguntas frecuentes y referencias consultadas.
 
 ---
 
-## 👤 ¿Quién soy?
+## ¿Quién soy?
 
-Soy estudiante de Ingeniería de Software, apasionado por construir soluciones tecnológicas que realmente mejoren procesos en entornos reales.  
-MiParqueo representa un esfuerzo por aplicar metodologías de análisis, diseño de software y experiencia de usuario en un proyecto funcional y bien documentado.
-
----
-
-## 💡 ¿Por qué deberías explorar este proyecto?
-
-Si eres profesor, compañero, desarrollador, o simplemente curioso por el mundo del software, aquí encontrarás:
-
-- Un ejemplo claro de cómo desarrollar un proyecto desde cero.
-- Documentación completa, organizada y aplicable a otros sistemas.
-- Buenas prácticas en levantamiento de requerimientos y diseño UML.
-- Una solución realista y replicable para problemas cotidianos en universidades.
-
-Puedes revisar, estudiar o adaptar este proyecto como base para tus propias ideas o desarrollos.
+Soy estudiante de Ingeniería de Software con interés en el desarrollo de soluciones tecnológicas orientadas a resolver problemas reales. MiParqueo representa un ejercicio práctico donde aplico metodologías de análisis, diseño, desarrollo web y experiencia de usuario, con el fin de construir una herramienta funcional y bien estructurada.
 
 ---
 
-## 🙌 ¡Gracias por visitar MiParqueo!
+## ¿Por qué deberías explorar este proyecto?
 
-Explora las secciones, revisa los diagramas, navega por las historias de usuario y conoce cada parte del sistema.  
-Si deseas compartir comentarios, sugerencias o necesitas más información, puedes escribirme a:
+Este proyecto puede resultar útil para estudiantes, profesores, desarrolladores o cualquier persona interesada en ver cómo se construye y documenta un sistema desde cero. Aquí encontrarás:
 
-📩 **tunombre@correo.com**
+- Un ejemplo completo de desarrollo académico.
+- Documentación detallada y organizada.
+- Buenas prácticas en análisis de requerimientos y modelado UML.
+- Un sistema aplicable a contextos reales en instituciones educativas.
 
-¡Tu retroalimentación es bienvenida y apreciada!
- de reservas de parqueadero, llamado "MiParqueo"
+Puedes revisar, estudiar o adaptar este proyecto como referencia para tus propios desarrollos.
+
+---
+
+## Gracias por visitar MiParqueo
+
+Te invito a explorar todas las secciones de esta wiki, revisar los diagramas, leer las historias de usuario y conocer cada parte del sistema.  
+Si deseas compartir comentarios o sugerencias, puedes contactarme al siguiente correo:
+
+**tunombre@correo.com**
+
+Tu retroalimentación será bienvenida y valorada.
