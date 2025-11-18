@@ -25,6 +25,17 @@ MiParqueo utiliza interfaces sencillas y responsivas, garantizando usabilidad, a
 
 **Descripcion:** Barra de navegación superior, tarjetas con estadísticas, tabla de espacios con acciones administrativas como bloquear, liberar, editar o forzar liberación.
 
+5. **Panel del Vigilante: validar accesos y registrar entradas/salidas**
+
+![image](https://github.com/user-attachments/assets/dc6b6c4a-0325-4662-b314-124eb91cd229)
+
+**Descripcion:** Interfaz para validación de reservas en tiempo real, con botones claros para registrar entrada/salida, campos de búsqueda y mensajes de éxito o alerta.
+
+6. **Pantalla de Historial y Gestión de Reservas**
+
+![image](https://github.com/user-attachments/assets/0b59c89d-9aaf-40dd-a07b-28745cac7702)
+
+**Descripcion:** Tabla con reservas ordenadas por fecha, estado visual y acciones disponibles (cancelar si está dentro del tiempo permitido).
 
 # 3.2 Interfaces de hardware
 No aplica.
