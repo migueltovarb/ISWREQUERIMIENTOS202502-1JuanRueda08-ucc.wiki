@@ -7,6 +7,25 @@ MiParqueo utiliza interfaces sencillas y responsivas, garantizando usabilidad, a
 
 **Descripcion:** Formulario con fondo azul, logo en la parte superior, campos para correo institucional y contraseña, botones “Cancelar” e “Iniciar sesión”
 
+2. **Panel Principal del Usuario: consultar disponibilidad y gestionar reservas**
+
+![image](https://github.com/user-attachments/assets/b25d41ab-9a3f-44bb-98f9-92ad1757cd12)
+
+**Descripcion**: Panel con vista de espacios coloreados: Verde = disponible, Amarillo = reservado, Rojo = ocupado, Gris = bloqueado, Botón principal: “Crear Reserva”.
+
+3. **Formulario para Crear una Reserva**
+
+![image](https://github.com/user-attachments/assets/99b2c370-7bc3-44db-9d8d-e51194cf71e1)
+
+**Descripcion:** Formulario con selectores de fecha y hora, campo de placa, y selección de espacio disponible.
+
+4. **Panel Administrativo: gestionar usuarios, espacios y reportes**
+
+![image](https://github.com/user-attachments/assets/fde688cf-b061-40b3-a527-f603577d2431)
+
+**Descripcion:** Barra de navegación superior, tarjetas con estadísticas, tabla de espacios con acciones administrativas como bloquear, liberar, editar o forzar liberación.
+
+
 # 3.2 Interfaces de hardware
 No aplica.
 
