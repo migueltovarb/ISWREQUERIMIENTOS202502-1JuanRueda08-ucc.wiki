@@ -1,5 +1,11 @@
 # 3.1 Interfaces de usuario
+MiParqueo utiliza interfaces sencillas y responsivas, garantizando usabilidad, accesibilidad y mensajes claros para todos los usuarios: estudiantes, docentes, vigilantes y administradores.
 
+1. **Pantalla de Inicio de Sesión (Login)**
+
+<img width="1309" height="816" alt="image" src="https://github.com/user-attachments/assets/cbe0543c-d28b-4878-8ab5-5dc04d66a40d" />
+
+**Descripcion:** Formulario con fondo azul, logo en la parte superior, campos para correo institucional y contraseña, botones “Cancelar” e “Iniciar sesión”
 
 # 3.2 Interfaces de hardware
 No aplica.
